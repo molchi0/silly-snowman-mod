@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "silly_snowman",
+  "version": "${version}",
+  "name": "Silly Snowman",
+  "description": "Дурной снеговик: чистый снег, без тыквы, большая зловещая улыбка и нож в руке. Бьёт в ближнем бою (2,5 сердца) и появляется в любом биоме во время грозы.",
+  "authors": ["Артём"],
+  "license": "MIT",
+  "icon": "assets/silly_snowman/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.sillysnowman.SillySnowmanMod"],
+    "client": ["net.sillysnowman.client.SillySnowmanClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
