@@ -11,12 +11,9 @@
   - 14 здоровья, та же скорость и дальность обзора (24 блока), звуки снежного голема;
   - нападает на игрока и на добрых (обычных) снеговиков; снежки добрых наносят ему 2 урона;
   - не замерзает; выпадает 0–15 снежков;
-  - появляется **в любом биоме во время грозы** (до 6 штук рядом с игроком, волны по 1–2 каждые 2 секунды,
-    на расстоянии 24–44 блока, под открытым небом, не на мирной сложности).
-- Если установлен мод **Evil Snowmen & Eternal Blizzard**, гроза идёт каждую ночь, и дурные снеговики приходят вместе со злыми.
-  Мод работает и сам по себе: достаточно обычной грозы или команды `/weather thunder`.
+  - **сам не появляется**: ни по биомам, ни во время грозы; только по команде или из яйца призыва.
 
-Для проверки: `/weather thunder` и выйди под открытое небо, либо `/summon silly_snowman:silly_snowman`,
+Появление: `/summon silly_snowman:silly_snowman`
 либо яйцо призыва `/give @s silly_snowman:silly_snowman_spawn_egg`.
 
 ## Сборка через GitHub (без установки Java)
@@ -32,6 +29,5 @@
 | Что | Где |
 |---|---|
 | Поведение, здоровье, урон | `src/main/java/net/sillysnowman/entity/SillySnowman.java` |
-| Спавн во время грозы | `src/main/java/net/sillysnowman/spawn/StormSpawner.java` |
 | Модель с ножом | `src/main/java/net/sillysnowman/client/SillySnowmanModel.java` |
 | Текстура | `src/main/resources/assets/silly_snowman/textures/entity/silly_snowman.png` |
